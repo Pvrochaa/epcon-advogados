@@ -1,0 +1,11 @@
+{
+  "name": "epcon-advogados-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da Epcon Advogados — landing page estática.",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Site estático — nada para compilar'",
+    "start": "npx serve ."
+  }
+}
